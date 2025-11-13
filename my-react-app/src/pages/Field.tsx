@@ -15,6 +15,7 @@ const Field = () => {
   
   const comments = useSelector((state: RootState) => state.comments.comments);
 
+
     useEffect(() => {
     if (data && comments.length === 0) {
       dispatch(setDigimon(data.content));

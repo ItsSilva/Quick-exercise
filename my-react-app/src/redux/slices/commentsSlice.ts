@@ -8,10 +8,12 @@ interface Comment {
 
 interface initialState {
   comments: Comment[];
+  favorites: Comment[];
 }
 
 const initialState: initialState = {
   comments: [],
+  favorites: [],
 };
 
 export const CommentsSlice = createSlice({
@@ -22,7 +24,7 @@ export const CommentsSlice = createSlice({
       state.comments = action.payload;
     },
     addDigimon: (state, action: PayloadAction<Comment>) => {
-      state.comments = [...state.comments, action.payload];
+      state.favorites = [...state.favorites, action.payload];
     },
   },
 });
